@@ -1,6 +1,10 @@
 # Marketing Analytics Dashboard (Power BI)
 
+> Part of [Cameron Scott's BI portfolio](https://github.com/CamScottDA).
+
 This Power BI project analyzes campaign performance, lead funnel progression, and marketing-to-sales outcomes for a sample wealth management company. The dashboard was built to evaluate which channels and campaigns drive the most qualified leads and customers, where the biggest funnel drop-offs occur, which campaigns are most efficient, and how marketing contributes to pipeline and revenue. The project uses a custom sample dataset modeled in a star schema with two fact tables and supporting dimensions.
+
+**Interactive view:** download the `.pbix` file and open it in Power BI Desktop (free).
 
 ## Project Summary
 Built a 3-page Power BI marketing analytics dashboard for a sample wealth management company to evaluate campaign performance, lead funnel conversion, marketing efficiency, and revenue impact. Designed a star schema with two fact tables and supporting dimensions, then created DAX measures and interactive visuals to answer five core business questions for leadership decision-making.
@@ -111,3 +115,8 @@ Highlights campaign efficiency and downstream business value using pipeline, CPL
 
 ## Why This Project Matters
 This project shows how marketing analytics can move beyond surface-level reporting and support real budget and funnel decisions. Instead of focusing only on traffic or lead volume, the dashboard connects acquisition, qualification, conversion, pipeline, and revenue so decision-makers can evaluate both efficiency and business impact.
+
+## More projects
+- [HVAC Operations Analytics](https://github.com/CamScottDA/hvac-operations-powerbi) · Power BI
+- [HR + Talent Acquisition](https://github.com/CamScottDA/HR_TA_Analytics_Dashboard) · Databricks SQL, Tableau
+- [E-Commerce Analytics](https://github.com/CamScottDA/eCommerce-Databricks-Dashboard) · Databricks SQL, Tableau
