@@ -120,3 +120,4 @@ This project shows how marketing analytics can move beyond surface-level reporti
 - [HVAC Operations Analytics](https://github.com/CamScottDA/hvac-operations-powerbi) · Power BI
 - [HR + Talent Acquisition](https://github.com/CamScottDA/HR_TA_Analytics_Dashboard) · Databricks SQL, Tableau
 - [E-Commerce Analytics](https://github.com/CamScottDA/eCommerce-Databricks-Dashboard) · Databricks SQL, Tableau
+- [Operations Command Center](https://github.com/CamScottDA/operations-command-center) · Web app, AI agents, Excel
